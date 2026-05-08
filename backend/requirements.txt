@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+langchain
+langchain-community
+langchain-core
+sentence-transformers
+faiss-cpu
+groq
+langchain-groq
+deep-translator
+pydantic-settings
+python-dotenv
+pydantic
+datasets>=2.14.0
+langchain-ollama
+kagglehub[pandas-datasets]  
+ 
